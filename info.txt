@@ -1,0 +1,12 @@
+{
+	"Name": "Utilize - Cookie Clicker",
+	"ID": "utilize",
+	"Author": "DevPieter",
+	"Description": "A simple Cookie Clicker modding library.",
+	"ModVersion": 1.0,
+	"GameVersion": 2.053,
+	"Date": "04/01/2026",
+	"Dependencies": [],
+	"Disabled": 1,
+	"AllowSteamAchievs": true
+}
