@@ -1,13 +1,16 @@
 Game.registerMod("utilize", {
     init: function () {
 
-        if (!this._listeners) this._listeners = {};
-        if (!this._listeners.updateMenu) this._listeners.updateMenu = [];
+        this.initListeners();
 
         if (!Game._utilizeHooked) {
             Game._utilizeHooked = true;
             this.initHooks();
         }
+    },
+    initListeners: function () {
+        if (!this._listeners) this._listeners = {};
+        if (!this._listeners.updateMenu) this._listeners.updateMenu = [];
     },
     initHooks: function () {
         this._updateMenu = Game.UpdateMenu;
@@ -35,6 +38,7 @@ Game.registerMod("utilize", {
         };
     },
     subscribeToMenu: function (callback) {
+        this.initListeners();
         this._listeners.updateMenu.push(callback);
     },
     writeSettingBlock: function (parent) {
